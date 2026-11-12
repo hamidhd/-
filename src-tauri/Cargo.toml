@@ -1,6 +1,6 @@
 [package]
 name = "fire-extinguisher-hse"
-version = "0.5.0"
+version = "0.6.0"
 description = "Fire Extinguisher HSE Management System - Desktop Windows App"
 authors = ["HSE Department"]
 edition = "2021"
